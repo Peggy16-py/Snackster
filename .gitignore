@@ -1,0 +1,14 @@
+node_modules/
+.expo/
+dist/
+web-build/
+.env
+.env.*
+!.env.example
+# never commit credentials or participant data
+*firebase-adminsdk*.json
+firebaseAcctKey.json
+*.csv
+firestore_export*
+.DS_Store
+.ipynb_checkpoints/
