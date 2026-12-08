@@ -125,7 +125,7 @@
     <div>
       <p><strong>Snackster</strong> is a purpose-built mobile app for <strong>ecological momentary assessment (EMA)</strong>: instead of asking people to remember what they ate at the end of the day, it asks short questions in the moment, right when an eating event happens.</p>
       <p>Our team designed the study, built the app with React Native and Firebase, and ran a <strong>14-day pilot with 12 participants</strong> through Apple TestFlight. Each log captured what people ate, how hungry they were, their mood, where they were and what they were doing, followed by a check-in 20 minutes later.</p>
-      <p>My role focused on <strong>participants and data</strong>: I recruited participants by email and managed them during the pilot, then analyzed and visualized participant engagement, the timing of eating events, and the relationship between mood and food choice, and presented these findings to the class.</p>
+      <p>I <strong>brainstormed the overall app design</strong> together with my teammates. After that, I was mainly responsible for <strong>participant management</strong> and for <strong>cleaning, analyzing and presenting the EMA data</strong>: I recruited participants by email and managed them during the pilot, prepared the raw logs for analysis, and visualized participant engagement, the timing of eating events, and the relationship between mood and food choice, which I presented to the class.</p>
       <p class="muted">Below: why we did this, the questions we asked, and the parts of the work I led.</p>
     </div>
   </div>
@@ -192,7 +192,7 @@
 <section id="my-work">
   <div class="wrap">
     <div class="eyebrow">My contributions</div>
-    <h2>Recruiting participants and turning pilot data into insight</h2>
+    <h2>Managing participants and turning EMA data into insight</h2>
     <p class="muted">I created all figures in this section in Python. The analyses are from the interim dataset presented in class (11 participants, Apr 27 – May 5, 2026). Participant IDs are anonymized.</p>
 
     <!-- Contribution 1 -->
@@ -219,10 +219,11 @@
         <figcaption>Per-participant total events vs. active days.</figcaption>
       </figure>
       <div>
-        <h3><span class="num">2</span>Surfacing uneven participation</h3>
+        <h3><span class="num">2</span>Surfacing uneven participation and cleaning the data</h3>
         <ul class="tight">
           <li>Comparing <strong>total events against active days</strong> for each participant showed a long tail: a few highly engaged users and several with only one or two logs.</li>
-          <li>This unevenness matters for analysis: the final dataset keeps only participants with <strong>at least 5 events</strong>, and only the two most engaged participants had enough data for individual-level models.</li>
+          <li>This unevenness shaped how I <strong>cleaned the data</strong>: the final dataset keeps only participants with <strong>at least 5 events</strong>, and only the two most engaged participants had enough data for individual-level models.</li>
+          <li>Cleaning also included resolving free-text "other" answers, flagging invalid entries, checking time zones and deriving features such as time of day and hunger change (<a href="https://github.com/Peggy16-py/Snackster/blob/main/analysis/snackster_data_cleaning.ipynb">notebook</a>).</li>
         </ul>
       </div>
     </div>
