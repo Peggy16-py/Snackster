@@ -8,12 +8,6 @@
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
-    "runtimeVersion": {
-      "policy": "sdkVersion"
-    },
-    "updates": {
-      "url": "https://u.expo.dev/260bf09e-255d-4754-980d-5ef31f6dff6c"
-    },
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
@@ -44,20 +38,14 @@
     },
     "plugins": [
       "expo-font",
-      "expo-updates",
       [
         "expo-notifications",
         {
           "icon": "./assets/icon.png",
           "color": "#2D6A4F"
         }
-      ]
-    ],
-    "extra": {
-      "eas": {
-        "projectId": "260bf09e-255d-4754-980d-5ef31f6dff6c"
-      }
-    },
-    "owner": "ramprakashreddy"
+      ],
+      "expo-status-bar"
+    ]
   }
 }

@@ -4,7 +4,6 @@ import {KEYS} from "../storage/storage";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 
 const FOLLOW_UP_DELAY_MS = 20 * 60 * 1000; // 20 minutes
-const projectId = "260bf09e-255d-4754-980d-5ef31f6dff6c"; // from app.json
 
 Notifications.setNotificationHandler({
   handleNotification: async () => ({
@@ -104,7 +103,15 @@ curl --location 'https://exp.host/--/api/v2/push/send' \
   "body": "Make sure to log any meals/snacks you'\''ve had so far!",
 }'
  */
+// Remote push tokens need your own EAS project. Returns null when unavailable
+// (e.g. in Expo Go without an EAS projectId) so onboarding is never blocked.
 export async function getPushToken() {
-  const projectId = "260bf09e-255d-4754-980d-5ef31f6dff6c";
-  return await Notifications.getExpoPushTokenAsync({ projectId }).data;
+  const projectId = process.env.EXPO_PUBLIC_EAS_PROJECT_ID;
+  if (!projectId) return null;
+  try {
+    const token = await Notifications.getExpoPushTokenAsync({ projectId });
+    return token.data;
+  } catch {
+    return null;
+  }
 }
