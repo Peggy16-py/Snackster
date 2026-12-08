@@ -4,6 +4,8 @@
 
 Snackster was built for a 14-day pilot study in *CS 598: AI Applied to Healthcare / Behavioral Health* (University of Illinois Urbana-Champaign, Spring 2026). Participants used it to log meals and snacks with context (hunger, mood, cravings, location, activity), and the collected data was used to train and compare **personalized vs. pooled** models that predict when and how people eat.
 
+**▶ [Watch the demo video](https://youtu.be/_XO6VggVkZ4)** · **[Project page](https://peggy16-py.github.io/Snackster/)**
+
 > Course project by Emma Chen, Peiyao (Peggy) Yang and Ram Prakash Reddy Motati. This repository is Peggy's continued version of the team's app.
 
 <!-- Screenshots: add images to docs/ and uncomment
@@ -56,7 +58,11 @@ Pooled models were evaluated with leave-one-participant-out cross-validation; pe
 
 ## My role
 
-<!-- TODO: Peggy to confirm her own contributions -->
+I brainstormed the overall app design with my teammates. After that, I was mainly responsible for:
+
+- **Participant management:** recruiting participants by email and managing them during the pilot
+- **EMA data cleaning and analysis:** preparing the raw Firestore logs for analysis ([notebook](analysis/snackster_data_cleaning.ipynb))
+- **Data visualization:** engagement, eating-time and mood-vs-food-choice figures (Python), presented to the class
 
 ## Running locally
 
@@ -74,4 +80,4 @@ For the analysis notebook, set `GOOGLE_APPLICATION_CREDENTIALS` to a Firebase se
 
 - [ ] Re-enable HealthKit integration (currently stubbed; manual entry only)
 - [ ] Add the modeling code and reproducible evaluation
-- [ ] Screenshots and a short demo video
+- [x] Demo video
